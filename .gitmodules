@@ -20,7 +20,7 @@
 	branch = main
 [submodule "moonray/moonshine"]
 	path = moonray/moonshine
-	url = https://github.com/OpenMoonRay/moonshine.git
+	url = https://github.com/ilasolomon/moonshine.git
 	branch = main
 [submodule "moonray/moonshine_usd"]
 	path = moonray/moonshine_usd
