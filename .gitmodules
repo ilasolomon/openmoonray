@@ -12,7 +12,7 @@
 	branch = main
 [submodule "moonray/mcrt_denoise"]
 	path = moonray/mcrt_denoise
-	url = https://github.com/OpenMoonRay/mcrt_denoise.git
+	url = https://github.com/ilasolomon/mcrt_denoise.git
 	branch = main
 [submodule "moonray/moonray"]
 	path = moonray/moonray
@@ -56,7 +56,7 @@
 	branch = main
 [submodule "cmake_modules"]
 	path = cmake_modules
-	url = https://github.com/OpenMoonRay/cmake_modules.git
+	url = https://github.com/ilasolomon/cmake_modules.git
 	branch = main
 [submodule "moonray/hydra/moonray_sdr_plugins"]
 	path = moonray/hydra/moonray_sdr_plugins
